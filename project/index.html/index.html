@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>iCoder</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- ✅ NAVBAR (ONLY MENU HERE) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">iCoder</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+             <a class="nav-link active" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item">
+             <a class="nav-link" href="about.html">About Us</a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+              >
+                Topics
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Technology</a></li>
+                <li><a class="dropdown-item" href="#">Web Development</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="#">Support</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact Us</a>
+            </li>
+          </ul>
+
+          <form class="d-flex">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+            />
+            <button class="btn btn-outline-light">Search</button>
+          </form>
+          <div class = "mx-4">
+            <div class="mx-2">
+        <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#loginModal">
+          Login
+         </button>
+      <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#signupModal">
+       Sign Up
+      </button>
+      </div>
+           
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!--login model-->
+   <div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Login</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label class="form-label">Email address</label>
+            <input type="email" class="form-control" placeholder="Enter email">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-control" placeholder="Enter password">
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100">Login</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>
+<!--signup model -->
+<div class="modal fade" id="signupModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Sign Up</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-control" placeholder="Enter name">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Email address</label>
+            <input type="email" class="form-control" placeholder="Enter email">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-control" placeholder="Enter password">
+          </div>
+
+          <button type="submit" class="btn btn-success w-100">Create Account</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>
+    <div id="carouselExampleFade" class="carousel slide carousel-fade">
+      <div class="carousel-inner">
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <img
+            src="https://tse3.mm.bing.net/th/id/OIP.LPI1h8BOVhlWn5zrQbPS3gHaEq?pid=Api&P=0&h=170"
+            class="d-block w-100"
+            alt="..."
+          />
+
+          <div
+            class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100"
+          >
+            <h2>Welcome to best coding platform</h2>
+            <p>Technology News, Development and Trends</p>
+            <div>
+              <button class="btn btn-danger">Technology</button>
+              <button class="btn btn-primary">Web Development</button>
+              <button class="btn btn-success">Tech Fun</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <img
+            src="https://www.ilounge.com/wp-content/uploads/2019/04/macbook-air.jpeg"
+            class="d-block w-100"
+            alt="..."
+          />
+
+          <div
+            class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100"
+          >
+            <h2>Welcome to best coding platform</h2>
+            <p>Technology News, Development and Trends</p>
+            <div>
+              <button class="btn btn-danger">Technology</button>
+              <button class="btn btn-primary">Web Development</button>
+              <button class="btn btn-success">Tech Fun</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+          <img
+            src="https://s.yimg.com/uu/api/res/1.2/n27f_m6MHBDHoz8Lhr05vw--~B/aD0xMjkzO3c9MjAwMDthcHBpZD15dGFjaHlvbg--/https://media-mbst-pub-ue1.s3.amazonaws.com/creatr-uploaded-images/2023-01/2f90fb70-9acc-11ed-bbf6-ab973f6a8d5c.cf.jpg"
+            class="d-block w-100"
+            alt="..."
+          />
+
+          <div
+            class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100"
+          >
+            <h2>Welcome to best coding platform</h2>
+            <p>Technology News, Development and Trends</p>
+            <div>
+              <button class="btn btn-danger">Technology</button>
+              <button class="btn btn-primary">Web Development</button>
+              <button class="btn btn-success">Tech Fun</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    <div class="container my-4">
+  <div class="row">
+
+    <!-- Card 1 -->
+    <div class="col-md-6">
+      <div class="row g-0 border rounded shadow-sm mb-4">
+
+        <!-- Text -->
+        <div class="col p-4 d-flex flex-column">
+          <strong class="text-primary">Forntend</strong>
+          <h3> Bootstrap Templates </h3>
+          <small class="text-muted">Nov 12</small>
+          <p>This is a wider card with supporting text below.</p>
+          <a href="#" class="stretched-link">Continue reading</a>
+        </div>
+
+        <!-- Image -->
+        <div class="col-auto">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.RZgsDqvVQEecrSZQYlpbnAHaE8?pid=Api&P=0&h=180"
+               width="200" height="250"
+               class="img-fluid"
+               alt="Thumbnail">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-6">
+      <div class="row g-0 border rounded shadow-sm mb-4">
+
+        <!-- Text -->
+        <div class="col p-4 d-flex flex-column">
+          <strong class="text-success">Python</strong>
+          <h3>Coding section</h3>
+          <small class="text-muted">Nov 11</small>
+          <p>This is a wider card with supporting text below.</p>
+          <a href="#" class="stretched-link">Continue reading</a>
+        </div>
+
+        <!-- Image -->
+        <div class="col-auto">
+          <img src="https://www.zdnet.com/a/img/resize/3d25b9c29ef51104aa28d7e31f4d44c8c871804c/2022/09/21/c8347dc2-f35d-4af1-921d-5a7e1b408f5c/zd-2023-premium-learn-to-code.jpg?auto=webp&width=1280"
+               width="200" height="250"
+               class="img-fluid"
+               alt="Thumbnail">
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="container my-4">
+  <div class="row">
+
+    <!-- Card 3 -->
+    <div class="col-md-6">
+      <div class="row g-0 border rounded shadow-sm mb-4 h-100">
+
+        <!-- Text -->
+        <div class="col p-4 d-flex flex-column">
+          <strong class="text-primary">Backend</strong>
+          <h3>FastAPI Templates</h3>
+          <small class="text-muted">Nov 12</small>
+          <p>This is a wider card with supporting text below.</p>
+          <a href="#" class="stretched-link">Continue reading</a>
+        </div>
+
+        <!-- Image -->
+        <div class="col-auto">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.xU0B0zJDZ3uxtyTp2wNmFgHaEK?pid=Api&P=0&h=180"
+               width="200" height="250"
+               class="img-fluid"
+               alt="Thumbnail">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-md-6">
+      <div class="row g-0 border rounded shadow-sm mb-4 h-100">
+
+        <!-- Text -->
+        <div class="col p-4 d-flex flex-column">
+          <strong class="text-success">Learn Coding</strong>
+          <h3>Coding</h3>
+          <small class="text-muted">Nov 11</small>
+          <p>This is a wider card with supporting text below.</p>
+          <a href="#" class="stretched-link">Continue reading</a>
+        </div>
+
+        <!-- Image -->
+        <div class="col-auto">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.aUM5hWeNko6gZt98lWbVJwHaFj?pid=Api&P=0&h=180"
+               width="200" height="250"
+               class="img-fluid"
+               alt="Thumbnail">
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleFade"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleFade"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+         <footer class="container"> <p class="float-end"><a href="#">Back to top</a></p> <p>© 2017–2026 icoder, Inc. · <a href="#">Privacy</a> · <a href="#">Terms</a></p> </footer>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    </div>
+  </body>
+</html>
